@@ -1833,6 +1833,8 @@ void SGTC_GuardVtables(const char *where)
 #define SGTC_OFS_ITEM_NEXT      0x1ac  // m_pNext
 #define SGTC_OFS_ITEM_ID        0x1b0  // m_iId
 #define SGTC_RVA_UCD_ITEMLOOP   0x8a9a9  // UpdateClientData: cmp [eax+edx*4+0xca4], 0
+#define SGTC_OFS_WEAPDISP       0x911  // weapon display flag (see SGTC_ClearActiveItem)
+#define SGTC_RVA_WEAPDISP_SET   0x7c1c2  // WeapDispSet(1): mov byte [eax+0x911], 1
 #elif defined(__linux__)
 // stc_i386.so has the same restart (CStargateTeamDM::NewRound at 0x184f42,
 // CStargateTeamCP::NewRound at 0x177b34). GCC's pointers to member functions
@@ -1849,6 +1851,8 @@ void SGTC_GuardVtables(const char *where)
 #define SGTC_OFS_UCD_ITEMLOOP   0x14743a // its loop: if (m_rgpPlayerItems[i]) ->UpdateClientData(this), i = 0..6
 #define SGTC_OFS_CORPSE_LINK    0x1a0    // corpse_control: the entity CStargateTeamDM::NewRound removes with it
 #define SGTC_OFS_NEWROUND_CORPSES 0x185493 // NewRound's corpse loop: if (corpse->link) UTIL_Remove(corpse->link)
+#define SGTC_OFS_WEAPDISP       0x925    // weapon display flag (see SGTC_ClearActiveItem)
+#define SGTC_OFS_WEAPDISP_SET   0x133ae4 // CBasePlayer::WeapDispSet(1): movb $0x1, 0x925(%eax)
 #endif
 
 //
@@ -2005,6 +2009,48 @@ static qboolean SGTC_ItemLive(char *item)
    return !pent->free && pent->pvPrivateData == item;
 }
 
+// The player loses its active weapon (it is being freed, or is gone).
+//
+// Every weapon's Deploy calls CBasePlayer::WeapDispSet(1), which sets a
+// "weapon display" flag. Each PostThink, SgtcThink calls WeapDispSet(2) when
+// that flag is set and m_pActiveItem is NULL, and WeapDispSet(2) clears the
+// flag... then calls m_pActiveItem->iMaxAmmo1() for the HUD message, on NULL
+// (both hl.dll and stc_i386.so). So clearing m_pActiveItem alone crashed the
+// player's next PostThink: 8 of the public server's 10 crashes from
+// 2026-10-24 to 2026-11-03 came right after an "unlinked" line above, in
+// CBasePlayerItem::iMaxAmmo1 <- WeapDispSet <- SgtcThink. Clear the flag too.
+static int SGTC_WeapDispKnown(void)
+{
+   static int known = -1;
+   if (known == -1)
+   {
+      if (!sgtc_hl_hi)
+         return 0;
+      static const unsigned char sig[] = {0xc6, 0x80, SGTC_OFS_WEAPDISP & 0xff, SGTC_OFS_WEAPDISP >> 8, 0x00, 0x00, 0x01};
+#ifdef _WIN32
+      unsigned int at = sgtc_hl_lo + SGTC_RVA_WEAPDISP_SET;
+#else
+      unsigned int at = sgtc_hl_lo + SGTC_OFS_WEAPDISP_SET;
+#endif
+      known = at + sizeof(sig) <= sgtc_hl_hi && !memcmp((void *)at, sig, sizeof(sig));
+      UTIL_ConsolePrintf("[sgtc] weapon display fix %s\n", known ? "installed" : "not installed (unknown game dll)");
+   }
+   return known;
+}
+
+static void SGTC_ClearActiveItem(edict_t *pPlayer, char *player)
+{
+   *(char **)(player + SGTC_OFS_ACTIVE_ITEM) = NULL;
+   pPlayer->v.viewmodel = 0;
+   pPlayer->v.weaponmodel = 0;
+   if (SGTC_WeapDispKnown() && *(player + SGTC_OFS_WEAPDISP))
+   {
+      *(player + SGTC_OFS_WEAPDISP) = 0;
+      UTIL_ConsolePrintf("[sgtc-stat] %s lost its active weapon: weapon display off (t=%.2f)\n",
+         STRING(pPlayer->v.netname), gpGlobals->time);
+   }
+}
+
 // Walks every inventory. Unlinks the weapon being freed (freeing), or with
 // freeing NULL the ones marked for removal. A list is cut at a weapon that is
 // already gone, since its m_pNext went with it.
@@ -2029,11 +2075,7 @@ static void SGTC_CheckInventories(const char *where, char *freeing)
                   STRING(pPlayer->v.netname), slot, gpGlobals->time);
                *link = NULL;
                if (*(char **)(player + SGTC_OFS_ACTIVE_ITEM) == item)
-               {
-                  *(char **)(player + SGTC_OFS_ACTIVE_ITEM) = NULL;
-                  pPlayer->v.viewmodel = 0;
-                  pPlayer->v.weaponmodel = 0;
-               }
+                  SGTC_ClearActiveItem(pPlayer, player);
                if (*(char **)(player + SGTC_OFS_CLIENT_ITEM) == item)
                   *(char **)(player + SGTC_OFS_CLIENT_ITEM) = NULL;
                if (*(char **)(player + SGTC_OFS_LAST_ITEM) == item)
@@ -2056,11 +2098,7 @@ static void SGTC_CheckInventories(const char *where, char *freeing)
             if (id > 0 && id < 32)
                pPlayer->v.weapons &= ~(1u << id);
             if (*(char **)(player + SGTC_OFS_ACTIVE_ITEM) == item)
-            {
-               *(char **)(player + SGTC_OFS_ACTIVE_ITEM) = NULL;
-               pPlayer->v.viewmodel = 0;
-               pPlayer->v.weaponmodel = 0;
-            }
+               SGTC_ClearActiveItem(pPlayer, player);
             if (*(char **)(player + SGTC_OFS_CLIENT_ITEM) == item)
                *(char **)(player + SGTC_OFS_CLIENT_ITEM) = NULL;
             if (*(char **)(player + SGTC_OFS_LAST_ITEM) == item)
@@ -2098,6 +2136,7 @@ void SGTC_OnFreeEntPrivateData(edict_t *pEnt)
    {
       said = TRUE;
       UTIL_ConsolePrintf("[sgtc] freed-weapon fix active (OnFreeEntPrivateData)\n");
+      SGTC_WeapDispKnown();
    }
    SGTC_CheckInventories("free", (char *)pEnt->pvPrivateData);
 #endif
