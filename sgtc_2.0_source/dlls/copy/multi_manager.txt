@@ -1,0 +1,418 @@
+-----------------------------------
+-----------------------------------
+
+Stargate Prefab for StargateTC
+By Brophis
+Multi_manager List for fag (coder)
+
+-----------------------------------
+-----------------------------------
+
+01) NAME: stage1
+
+chevronsnd		0
+dial1change1		0
+dhdglyph1_on		0
+ch1relayon		0
+-----------------------------
+02) NAME: stage2
+
+chevronsnd		0
+dial1change2		0
+dhdglyph2_on		0
+ch2relayon		0
+-----------------------------
+03) NAME: stage3
+
+chevronsnd		0
+dial1change3		0
+dhdglyph3_on		0
+ch3relayon		0
+-----------------------------
+04) NAME: stage4
+
+chevronsnd		0
+dial1change4		0
+dhdglyph4_on		0
+ch4relayon		0
+-----------------------------
+05) NAME: stage5
+
+chevronsnd		0
+dial1change5		0
+dhdglyph5_on		0
+ch5relayon		0
+-----------------------------
+06) NAME: stage6
+
+chevronsnd		0
+dial1change6		0
+dhdglyph6_on		0
+ch6relayon		0
+-----------------------------
+07) NAME: stage7
+
+chevronsnd		0
+dial1change7		0
+dhdglyph7_on		0
+ch7relayon		0
+-----------------------------
+08) NAME: stage8
+
+2chmm			0
+dhdglyph8_on		0
+hurt2x			1.15
+sonvortex		0.25
+2dhdchevronsoff		0
+dial1off		0
+opening			1.15
+closing_but_on		0
+gateclose_tr_on_tr_on	0
+vortex5			1.45
+2chevronsnd		0
+stage8b			0
+g1tele_x_on		1.15
+wormtelex_2		1.15
+-----------------------------
+09) NAME: stage8b
+
+dial2off		0
+insplash_tr1_on		0
+outsplash_tr2_on	0
+opening_spr		0
+gxtele_1_on_tr_on1	0
+gxtele_2_on_tr_on1	0
+gxtele_3_on_tr_on1	0
+gxtele_4_on_tr_on1	0
+gxtele_5_on_tr_on1	0
+-----------------------------
+10) NAME: 2stage1
+
+dial2change1		0
+2chevronsnd		0
+2dhdglyph1_on		0
+2ch1relayon		0
+-----------------------------
+11) NAME: 2stage2
+
+dial2change2		0
+2chevronsnd		0
+2dhdglyph2_on		0
+2ch2relayon		0
+-----------------------------
+12) NAME: 2stage3
+
+dial2change3		0
+2chevronsnd		0
+2dhdglyph3_on		0
+2ch3relayon		0
+------------------------------
+13) NAME: 2stage4
+
+dial2change4		0
+2chevronsnd		0
+2dhdglyph4_on		0
+2ch4relayon		0
+-----------------------------
+14) NAME: 2stage5
+
+dial2change5		0
+2chevronsnd		0
+2dhdglyph5_on		0
+2ch5relayon		0
+------------------------------
+15) NAME: 2stage6
+
+dial2change6		0
+2chevronsnd		0
+2dhdglyph6_on		0
+2ch6relayon		0
+-----------------------------
+16) NAME: 2stage7
+
+dial2change7		0
+2chevronsnd		0
+2dhdglyph7_on		0
+2ch7relayon		0
+------------------------------
+17) NAME: 2stage8
+
+chmm			0
+2dhdglyph8_on		0
+hurt1x			1.15
+sonvortex		0.25
+dial2off		0
+dhdchevronsoff		0
+opening			1.15
+closing_butb_on		0
+gateclose_tr_on_trb_on	0
+vortex5			1.45
+chevronsnd		0
+2stage8b		0
+wormtelex_1		1.15
+g2tele_x_on		1.15
+-----------------------------
+18) NAME: 2stage8b
+
+dial1off		0
+insplash_tr2_on		0
+outsplash_tr1_on	0
+opening_spr		0
+gxtele_1_on_tr_on2	0
+gxtele_2_on_tr_on2	0
+gxtele_3_on_tr_on2	0
+gxtele_4_on_tr_on2	0
+gxtele_5_on_tr_on2	0
+-----------------------------
+19) NAME: opening
+
+vo1			0
+vo2			0.1
+vo3			0.2
+vo4			0.3
+vo5			0.4
+vortexlight		0.1
+openingb		0.5
+hurt1_on		0.1
+2hurt1_on		0.1
+-----------------------------
+20) NAME: openingb
+
+vo6			0.1
+vo7			0.2
+vo8			0.3
+vo9			0.4
+eh			0.4
+closing_but		16
+hurt1_off		1.2
+2hurt1_off		1.2
+------------------------------
+21) NAME: desactivation
+
+hurt2x			0
+sonvortexferme		0
+vortex0			0
+dhdchevronsoff		2.9
+eh			0
+vortexlight		1.5
+chmmoff			2.8
+2chmmoff		2.8
+dial1on			3
+dial2on			3
+closing_spr		1.5
+closingwhite_spr	0
+closingwhite_spr#1	1.5
+g1tele_x_off		0
+-----------------------------
+22) NAME: desactivationb
+
+sonvortexferme		0
+hurt1x			0
+vortex0			0
+2dhdchevronsoff		2.9
+eh			0
+vortexlight		1.5
+2chmmoff		2.8
+chmmoff			2.8
+dial1on			3
+dial2on			3
+closing_spr		1.5
+closingwhite_spr	0
+closingwhite_spr#1	1.5
+g2tele_x_off		0
+-----------------------------
+23) NAME: gateclose_mm
+
+gateclose_tr_off	0
+closing_but2		3.5
+closing_but2_on		0
+------------------------------
+24) NAME: gatecloseb_mm
+
+gateclose_tr_off	0
+closing_but2		3.5
+closing_but2b_on	0
+-----------------------------
+25) NAME: chmm
+
+ch1relayon		0
+ch2relayon		0
+ch3relayon		0
+ch4relayon		0
+ch5relayon		0
+ch6relayon		0
+ch7relayon		0
+-----------------------------
+26) NAME: 2chmm
+
+2ch1relayon		0
+2ch2relayon		0
+2ch3relayon		0
+2ch4relayon		0
+2ch5relayon		0
+2ch6relayon		0
+2ch7relayon		0
+-----------------------------
+27) NAME: chmmoff
+
+ch1relayoff		0
+ch2relayoff		0
+ch3relayoff		0
+ch4relayoff		0
+ch5relayoff		0
+ch6relayoff		0
+ch7relayoff		0
+------------------------------
+28) NAME: 2chmmoff
+
+2ch1relayoff		0
+2ch2relayoff		0
+2ch3relayoff		0
+2ch4relayoff		0
+2ch5relayoff		0
+2ch6relayoff		0
+2ch7relayoff		0
+------------------------------
+29) NAME: dhdchevronsoff
+
+dhdglyph1_off		0
+dhdglyph2_off		0
+dhdglyph3_off		0
+dhdglyph4_off		0
+dhdglyph5_off		0
+dhdglyph6_off		0
+dhdglyph7_off		0
+dhdglyph8_off		0
+-----------------------------
+30) NAME: 2dhdchevronsoff
+
+2dhdglyph1_off		0
+2dhdglyph2_off		0
+2dhdglyph3_off		0
+2dhdglyph4_off		0
+2dhdglyph5_off		0
+2dhdglyph6_off		0
+2dhdglyph7_off		0
+2dhdglyph8_off		0
+-----------------------------
+31) NAME: g1tele_x_on
+
+g1tele_1_on		0
+g1tele_2_on		0
+g1tele_3_on		0
+g1tele_4_on		0
+g1tele_5_on		0
+-----------------------------
+32) NAME: g2tele_x_on
+
+g2tele_1_on		0
+g2tele_2_on		0
+g2tele_3_on		0
+g2tele_4_on		0
+g2tele_5_on		0
+-----------------------------
+33) NAME: g1tele_x_off
+
+g1tele_1_off		0
+g1tele_2_off		0
+g1tele_3_off		0
+g1tele_4_off		0
+g1tele_5_off		0
+-----------------------------
+34) NAME: g2tele_x_off
+
+g2tele_1_off		0
+g2tele_2_off		0
+g2tele_3_off		0
+g2tele_4_off		0
+g2tele_5_off		0
+-----------------------------
+35) NAME: wormtelex_1
+
+wormtele1_1		0
+wormtele2_1		0
+wormtele3_1		0
+wormtele4_1		0
+wormtele5_1		0
+-----------------------------
+36) NAME: wormtelex_2
+
+wormtele1_2		0
+wormtele2_2		0
+wormtele3_2		0
+wormtele4_2		0
+wormtele5_2		0
+-----------------------------
+37) NAME: gxtele_1_off
+
+g1tele_1_off		0
+g2tele_1_off		0
+wormtrain1		0
+-----------------------------
+38) NAME: gxtele_2_off
+
+g1tele_2_off		0
+g2tele_2_off		0
+wormtrain2		0
+-----------------------------
+39) NAME: gxtele_3_off
+
+g1tele_3_off		0
+g2tele_3_off		0
+wormtrain3		0
+-----------------------------
+40) NAME: gxtele_4_off
+
+g1tele_4_off		0
+g2tele_4_off		0
+wormtrain4		0
+-----------------------------
+41) NAME: gxtele_5_off
+
+g1tele_5_off		0
+g2tele_5_off		0
+wormtrain5		0
+-----------------------------
+42) NAME: worm_tele_master_mm1
+
+worm_tele_master1	0
+worm_tele_master1#1	0.1
+-----------------------------
+43) NAME: worm_tele_master_mm2
+
+worm_tele_master2	0
+worm_tele_master2#1	0.1
+-----------------------------
+44) NAME: worm_tele_master_mm3
+
+worm_tele_master3	0
+worm_tele_master3#1	0.1
+-----------------------------
+45) NAME: worm_tele_master_mm4
+
+worm_tele_master4	0
+worm_tele_master4#1	0.1
+-----------------------------
+46) NAME: worm_tele_master_mm5
+
+worm_tele_master5	0
+worm_tele_master5#1	0.1
+-----------------------------
+47) NAME: brophis1
+
+splash1			0.12
+gate_push1		0
+gate_push1#1		0.16
+-----------------------------
+48) NAME: brophis2
+
+splash2			0.12
+gate_push2		0
+gate_push2#1		0.16
+-----------------------------
+49) NAME: ch_sprites_off
+
+chmmoff			0
+2chmmoff		0
+closingwhite_spr_off	0
+-----------------------------
