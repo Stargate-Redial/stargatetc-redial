@@ -1,0 +1,350 @@
+// Stargate TC Team
+// Anti copy systeme
+// version 1.00
+// for Worldcraft 3.3 and above, and StargateTC beta 1.0 and above
+// by FAG
+@PointClass base(Targetname) color(255 128 0) = multi_gate_1 : "Auto MultiTarget Manager part 1"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_2 : "Auto MultiTarget Manager part 2"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_3 : "Auto MultiTarget Manager part 3"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_4 : "Auto MultiTarget Manager part 4"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_5 : "Auto MultiTarget Manager part 5"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_6 : "Auto MultiTarget Manager part 6"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_7 : "Auto MultiTarget Manager part 7"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_8 : "Auto MultiTarget Manager part 8"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_9 : "Auto MultiTarget Manager part 9"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_10 : "Auto MultiTarget Manager part 10"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_11 : "Auto MultiTarget Manager part 11"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_12 : "Auto MultiTarget Manager part 12"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_13 : "Auto MultiTarget Manager part 13"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_14 : "Auto MultiTarget Manager part 14"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_15 : "Auto MultiTarget Manager part 15"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_16 : "Auto MultiTarget Manager part 16"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_17 : "Auto MultiTarget Manager part 17"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_18 : "Auto MultiTarget Manager part 18"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_19 : "Auto MultiTarget Manager part 19"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_20 : "Auto MultiTarget Manager part 20"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_21 : "Auto MultiTarget Manager part 21"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_22 : "Auto MultiTarget Manager part 22"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_23 : "Auto MultiTarget Manager part 23"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_24 : "Auto MultiTarget Manager part 24"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_25 : "Auto MultiTarget Manager part 25"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_26 : "Auto MultiTarget Manager part 26"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_27 : "Auto MultiTarget Manager part 27"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_28 : "Auto MultiTarget Manager part 28"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_29 : "Auto MultiTarget Manager part 29"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_30 : "Auto MultiTarget Manager part 30"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_31 : "Auto MultiTarget Manager part 31"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_32 : "Auto MultiTarget Manager part 32"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_33 : "Auto MultiTarget Manager part 33"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_34 : "Auto MultiTarget Manager part 34"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_35 : "Auto MultiTarget Manager part 35"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_36 : "Auto MultiTarget Manager part 36"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_37 : "Auto MultiTarget Manager part 37"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_38 : "Auto MultiTarget Manager part 38"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_39 : "Auto MultiTarget Manager part 39"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_40 : "Auto MultiTarget Manager part 40"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_41 : "Auto MultiTarget Manager part 41"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_42 : "Auto MultiTarget Manager part 42"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_43 : "Auto MultiTarget Manager part 43"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_44 : "Auto MultiTarget Manager part 44"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_45 : "Auto MultiTarget Manager part 45"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_46 : "Auto MultiTarget Manager part 46"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_47 : "Auto MultiTarget Manager part 47"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_48 : "Auto MultiTarget Manager part 48"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+@PointClass base(Targetname) color(255 128 0) = multi_gate_49 : "Auto MultiTarget Manager part 49"
+[
+    spawnflags(Flags) =
+    [
+        1 : "multithreaded" : 0
+    ]
+]
+
+// End anti-copy system
